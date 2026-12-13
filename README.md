@@ -1,4 +1,4 @@
-# headshotai.net
+# Headshot AI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,98 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-headshotai.net is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://headshotai.net
+Headshot AI provides an AI-powered headshot generation service that lets individuals and teams create professional-quality portrait images from a few selfies. Users can upload 3‑6 photos, select a desired look, and generate matching headshots for team members, which can be shared via a link and exported in bulk. The platform targets businesses needing consistent visual branding for profiles, marketing, or internal directories, offering a simple web interface and API access for integration.
+
+**Areas:** AI · Image Generation · Headshots · SaaS · Photography
+
+## Headshot AI on APIs.io
+
+Everything profiled for Headshot AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/headshotai-net/](https://apis.io/providers/headshotai-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Headshot AI API](https://apis.io/apis/headshotai-net/headshot-ai-api/) — Headshot AI provides an AI-powered headshot generation service with an API documented in its llms.txt file.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Headshot AI Domain Security](https://apis.io/security/headshotai-net/headshotai-net-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Headshot AI Plans Pricing](https://apis.io/plans/headshotai-net/headshotai-net-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://headshotai.net)
+- [Documentation](https://headshotai.net/llms.txt)
+- [Pricing](https://headshotai.net/pricing)
+- [Support](https://headshotai.net/support)
+- [Blog](https://headshotai.net/blog)
+- [Terms of service](https://headshotai.net/terms-of-service)
+- [Privacy policy](https://headshotai.net/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 21.1** — emerging · rubric 0.27.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 60.0 |
+
+**Agent readiness 21.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.2** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/headshotai-net/](https://apis.io/providers/headshotai-net/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Headshot AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/headshotai-net/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
